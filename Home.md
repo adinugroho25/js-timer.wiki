@@ -1,5 +1,5 @@
-Sample Of Usage
-<!DOCTYPE html>
+Sample of Usage
+`<!DOCTYPE html>
 <html>
 <head>
 	<title></title>
@@ -55,3 +55,4 @@ Sample Of Usage
  	}	
 </script>
 
+`
